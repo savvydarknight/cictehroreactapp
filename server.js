@@ -30,7 +30,7 @@ app.get('/health', (req, res) => {
 // Root endpoint
 app.get('/', (req, res) => {
     res.json({
-        message: '🚀 Cictehro Premium Search Engine - 100% FREE',
+        message: '🚀 Cictehro Search Engine',
         version: '1.0.0',
         endpoints: {
             suggestions: 'GET /api/search/suggestions?q=query',
@@ -53,10 +53,6 @@ const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
     console.log('🚀🚀🚀 CICTEHRO SEARCH ENGINE 🚀🚀🚀');
     console.log(`📍 Port: ${PORT}`);
-    console.log(`🔍 Endpoints:`);
-    console.log(`   http://localhost:${PORT}/api/search/suggestions?q=iphone`);
-    console.log(`   http://localhost:${PORT}/api/search/products?q=laptop&rating=4`);
-    console.log(`   http://localhost:${PORT}/api/search/trending`);
-    console.log('');
-    console.log('✅ Backend ready! Premium search activated!');
+    console.log('✅ Backend ready! Search activated!');
+
 });
